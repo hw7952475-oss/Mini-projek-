@@ -1,0 +1,53 @@
+pB001,Python Dasar,Andi,2025,Tersedia
+B002,Algoritma dan Pemrograman,Budi,2024,Tersedia
+B003,Struktur Data,Citra,2023,Dipinjam
+B004,Basis Data,Dewi,2022,Tersedia
+B005,Pemrograman Berorientasi Objek,Eko,2025,Tersedia
+B006,Jaringan Komputer,Fajar,2023,Dipinjam
+B007,Sistem Operasi,Gina,2024,Tersedia
+B008,Kecerdasan Buatan,Hendra,2025,Tersedia
+B009,Machine Learning,Indra,2024,Tersedia
+B010,Rekayasa Perangkat Lunak,Joko,2023,Tersedia
+B011,Keamanan Komputer,Kiki,2024,Dipinjam
+B012,Cloud Computing,Lina,2025,Tersedia
+B013,Data Mining,Mario,2023,Tersedia
+B014,Analisis Sistem,Nina,2022,Tersedia
+B015,Desain Web,Oki,2025,Dipinjam
+B016,Pemrograman Mobile,Putra,2024,Tersedia
+B017,Internet of Things,Qori,2023,Tersedia
+B018,Multimedia,Rian,2022,Tersedia
+B019,Komputasi Awan,Santi,2025,Dipinjam
+B020,Big Data,Tono,2024,Tersedia
+B021,Dasar Java,Umar,2023,Tersedia
+B022,Dasar Python,Vina,2025,Tersedia
+B023,C++ Lanjut,Wahyu,2024,Dipinjam
+B024,HTML dan CSS,Yuni,2023,Tersedia
+B025,JavaScript Modern,Zaki,2025,Tersedia
+B026,Framework Laravel,Agus,2024,Tersedia
+B027,Framework React,Bella,2025,Dipinjam
+B028,PHP Dasar,Cahyo,2023,Tersedia
+B029,MySQL Lengkap,Deni,2022,Tersedia
+B030,PostgreSQL,Elsa,2024,Tersedia
+B031,Manajemen Proyek,Fikri,2025,Dipinjam
+B032,UML dan Perancangan,Gilang,2023,Tersedia
+B033,Pengujian Perangkat Lunak,Hani,2024,Tersedia
+B034,Kriptografi,Irfan,2025,Tersedia
+B035,Etika Profesi IT,Jihan,2022,Dipinjam
+B036,Pengolahan Citra,Kevin,2024,Tersedia
+B037,Robotika,Laras,2025,Tersedia
+B038,Data Science,Mila,2024,Tersedia
+B039,Deep Learning,Nando,2025,Dipinjam
+B040,Blockchain,Oskar,2023,Tersedia
+B041,Pemrograman Rust,Pandu,2025,Tersedia
+B042,Pemrograman Go,Qila,2024,Tersedia
+B043,Pemrograman Kotlin,Rendra,2025,Dipinjam
+B044,Pemrograman Swift,Siska,2023,Tersedia
+B045,Visual Basic,Teguh,2022,Tersedia
+B046,Assembly Dasar,Udin,2023,Tersedia
+B047,Linux Server,Valen,2024,Dipinjam
+B048,Administrasi Jaringan,Wulan,2025,Tersedia
+B049,Pemrograman Game,Yoga,2024,Tersedia
+B050,Analisis Data,Zahra,2025,Tersedia
+B051,SBK,yuyun,1995,Tersedia
+B052,Bahasa Sunda,yayat,1980,Tersedia
+B053,Bahasa inggris,jonherman,1985,Tersedia
